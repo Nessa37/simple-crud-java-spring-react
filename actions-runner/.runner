@@ -1,0 +1,11 @@
+﻿{
+  "agentId": 2,
+  "agentName": "DESKTOP-5UUQ49O",
+  "poolId": 1,
+  "poolName": "Default",
+  "serverUrl": "https://pipelinesghubeus23.actions.githubusercontent.com/RliJye9kXE8R3Dr7p85r3Cj7Kin7rOF8SCE6pRQ5aLuAj177R6/",
+  "gitHubUrl": "https://github.com/Nessa37/simple-crud-java-spring-react",
+  "workFolder": "_work",
+  "useV2Flow": true,
+  "serverUrlV2": "https://broker.actions.githubusercontent.com/"
+}
